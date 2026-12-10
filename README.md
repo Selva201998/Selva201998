@@ -1,16 +1,85 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Selva Ganapathy Elangovan 👋</h1>
 
-<!--
-**Selva201998/Selva201998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Founding AI Engineer @ KalpIQ · Full-Stack AI & Automation Engineer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Building practical, production-oriented AI systems — from intelligent agents and data pipelines to full-stack applications and cloud infrastructure.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/Selva201998">GitHub</a> ·
+  <a href="https://kalpiq.ai/">KalpIQ</a>
+</p>
+
+---
+
+### 👨‍💻 About me
+
+- 🚀 **Founding Engineer at [KalpIQ](https://kalpiq.ai/)** — working across frontend, backend, database architecture, AI integrations and cloud infrastructure.
+- 🎓 **M.Sc. Digital Engineering**, Bauhaus-Universität Weimar, Germany.
+- 🧠 I build **LLM applications, AI agents, retrieval-augmented generation (RAG)** systems and data-driven automation workflows.
+- 🛠️ My experience spans **Python/FastAPI, TypeScript/Next.js, APIs, PostgreSQL, cloud deployment and workflow orchestration**.
+- ⚡ I'm especially interested in taking AI features from prototypes to reliable, explainable applications.
+
+### 🧰 Technology stack
+
+**Languages & frameworks**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI, data & automation**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Infrastructure & databases**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+
+### 🚀 Featured projects
+
+| Project | What I built |
+| --- | --- |
+| ⚡ **[GridOps AI](https://github.com/Selva201998/GridOps-AI)** | Grid monitoring and anomaly detection prototype using Isolation Forest, FastAPI, interactive dashboards and grounded AI analysis. |
+| 📈 **[Industrial Energy Intelligence](https://github.com/Selva201998/industrial-energy-intelligence)** | AI assistant for industrial electricity analytics with tool-based reasoning, load profiles and explainable peak-load forecasting. |
+| 🛡️ **[AI Compliance Operations Assistant](https://github.com/Selva201998/AI-Compliance-Operations-Assistant)** | Human-in-the-loop AI workflow automation with confidence-based routing, escalation and auditable decisions. |
+| 🎯 **[Avles — Marketing Automation](https://github.com/Selva201998/Avles_Martech)** | Illustrative SaaS dashboard for lifecycle automation, segmentation, human review and marketing operations. |
+
+### 💼 Experience highlights
+
+- **KalpIQ — Founding Engineer:** Full-stack product engineering, cloud infrastructure, database systems and generative AI integrations.
+- **Supervea — Founding Engineering:** AI gateway architecture, model routing, semantic caching and scalable backend services.
+- **Constancy GmbH — AI Developer:** AI-assisted business workflows, CRM integrations and operations automation.
+- **Navimatix GmbH — Machine Learning:** Energy forecasting and data analysis.
+- **Saint-Gobain India — Analytics & Operational Excellence:** Predictive analytics and KPI reporting.
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Selva201998&show_icons=true&hide_border=true" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Selva201998&layout=compact&hide_border=true" alt="Most used languages in public repositories" />
+</p>
+
+> GitHub statistics are generated by a third-party service and may be temporarily unavailable. Language statistics reflect repository code, not overall professional proficiency.
+
+### 🤝 Let's connect
+
+I'm interested in **applied AI engineering, agentic systems, intelligent automation, full-stack platforms and practical machine learning**.
+
+Explore my [repositories](https://github.com/Selva201998?tab=repositories) and projects, or learn about the product we're building at [KalpIQ](https://kalpiq.ai/).
